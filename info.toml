@@ -1,0 +1,9 @@
+[meta]
+id = "tm2-collisions-v1"
+name = "TM2 SplitScreen Collisions"
+author = "TuAmigoFiel"
+version = "1.0"
+siteid = 0
+description = "Enable collisions with other players designed for the hidden splitscreen mode"
+
+[settings]
