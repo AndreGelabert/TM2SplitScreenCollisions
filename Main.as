@@ -1,4 +1,12 @@
-// Main.as
+// --- PERSISTENCE (Native Openplanet Settings) ---
+
+[Setting name="Enable Collisions by default"]
+
+bool g_enabled = false;
+
+[Setting name="Show Window"]
+
+bool g_windowOpen = false;
 
 // Handle to track the current rules object in memory
 CTrackManiaRaceRules@ g_lastRulesHandle = null;
